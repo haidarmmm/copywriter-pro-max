@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "profiles": [
+    {
+      "name": "Example voice",
+      "language": "en",
+      "register": "conversational",
+      "purpose": "general",
+      "status": "provisional",
+      "confidence": "low",
+      "sample_count": 0,
+      "preferences": {
+        "tone": [],
+        "vocabulary": [],
+        "sentence_rhythm": [],
+        "paragraph_style": [],
+        "punctuation": [],
+        "preferred_expressions": [],
+        "avoid_expressions": [],
+        "other": []
+      },
+      "observations": [],
+      "user_confirmed": false
+    }
+  ]
+}
