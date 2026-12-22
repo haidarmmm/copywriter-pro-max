@@ -1,0 +1,4 @@
+interface:
+  display_name: "Copywriter Pro Max"
+  short_description: "Personalized copywriting and editorial quality control"
+  default_prompt: "Use $copywriter-pro-max to write natural, audience-appropriate copy in my own voice."
