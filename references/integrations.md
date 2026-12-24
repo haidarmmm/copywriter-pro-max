@@ -1,6 +1,6 @@
 # Optional external integrations
 
-Discover availability in the host's plugin/MCP/API catalog before recommendation; do not claim installation or live access from this list. Verify official docs and supported languages when actually configuring. No integration is required for the core skill. Do not offer bundled local tools as recommendations.
+On first use, or after migration from an earlier version with no explicit integration choice, perform a proactive discovery and show the external tools panel even if no current gap exists. Search the host's available plugin/MCP catalog for task-appropriate external services if supported; do not assume catalog presence from this reference. If a known candidate is not verified, label it as such and do not give it a working connect control. Discover availability in the host's plugin/MCP/API catalog before recommendation; do not claim installation or live access from this list. Verify official docs and supported languages when actually configuring. No integration is required for the core skill. Do not offer bundled local tools as recommendations.
 
 - DeepL Write (plugin/API if supported): independent English phrasing, grammar and tone; verify current language coverage before use; don't assume Arabic Write support. https://support.deepl.com/hc/en-us/articles/6318834492700-About-DeepL-Write
 - LanguageTool external proofreading API: language-sensitive grammar/style/spelling checks; coverage varies by language; validate limits and privacy. https://languagetool.org/http-api/
