@@ -1,4 +1,4 @@
-# Copywriter Pro Max
+# Copywriter Pro Max v1.1
 
 **A platform-independent copywriting and editorial skill, built by Haidar Majd Merhej.**
 
@@ -6,12 +6,12 @@ Copywriter Pro Max helps AI assistants create natural, original, audience-approp
 
 ## Highlights
 
-- Optional three-topic writing assessment, existing writing samples, or skip and learn from feedback.
+- Clear first-use writing-style panel with three independent writing fields, existing samples, or skip and learn from feedback.
 - Separate, portable writing profiles for languages and contexts.
 - Fast, Professional (default) and Advanced editorial modes.
 - English and Arabic support, including dialect-aware guidance.
 - Offline diagnostics for sentence patterns, repeated phrases, approximate English readability, and numerical consistency.
-- Optional external integrations when supported and useful; no mandatory API key or paid service.
+- Proactive first-use external integration assessment, independent of the writing-style decision. Optional external tools, verified availability and explicit connection/skip choices; no mandatory API key or paid service.
 - Privacy-first handling of writing samples and profile storage.
 
 ## Quick start
@@ -23,6 +23,8 @@ Copywriter Pro Max helps AI assistants create natural, original, audience-approp
 Example request:
 
 > Use Copywriter Pro Max to write a concise LinkedIn post in my personal voice. Skip the initial writing assessment for now.
+
+First use presents two separate onboarding panels: **Your writing style** and **Optional external tools**. Skipping writing samples does not skip tool assessment. Hosts without interactive forms use an equivalent text-based onboarding flow. Existing users without an integration decision see the external tools panel once after upgrading.
 
 The skill is designed to degrade gracefully across AI hosts. It was tested in ChatGPT's agent environment; individual third-party hosts and external integrations have not been live-verified. Check your host's current skill, file, persistence and script-execution support.
 
@@ -55,6 +57,8 @@ Do not commit personal samples, real writing profiles, API keys, or private draf
 ## Validation
 
 Version 1.0: 14 automated tests and two separate forward tests (English professional copy and Syrian Arabic advertising copy) passed during development.
+
+Version 1.1: all 14 automated tests passed again, and two further forward tests verified first-use sample/tool panels and independent external-tool assessment after skipping writing samples. No external account was connected.
 
 ## License
 
